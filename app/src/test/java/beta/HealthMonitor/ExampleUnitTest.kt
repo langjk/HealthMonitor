@@ -1,4 +1,4 @@
-package beta.HealthMonitor
+package beta.healthmonitor
 
 import org.junit.Test
 

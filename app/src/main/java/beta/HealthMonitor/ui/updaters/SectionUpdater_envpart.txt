@@ -1,0 +1,15 @@
+    fun List<SensorSection>.updateEnvironmentSection(sample: EnvironmentSensorSample): List<SensorSection> {
+        return map { section ->
+            if (section.title == DashboardState.ENVIRONMENT_SECTION_TITLE) {
+                section.copy(
+                    metrics = listOf(
+                        SensorMetric(
+                            label = "光照",
+                            value = SensorFormatters.formatLight(sample.light),
+                            status = sample.light.toStatus()
+                        )
+                    )
+                )
+            } else section
+        }
+    }

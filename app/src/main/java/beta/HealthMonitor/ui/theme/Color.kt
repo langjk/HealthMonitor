@@ -1,4 +1,4 @@
-package beta.HealthMonitor.ui.theme
+package beta.healthmonitor.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
